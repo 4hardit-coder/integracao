@@ -1,3 +1,4 @@
+```mermaid
 graph TD
     %% Estilização de Segurança e Rede
     classDef edge fill:#f96,stroke:#333,stroke-width:2px,color:#000;
@@ -58,4 +59,4 @@ graph TD
     OD -->|Monitora Expiração| RD
     OD <-->|Renova Tokens de Acesso| TagPlus
     OD -->|Persiste Credenciais Seguras| PG
-
+```
